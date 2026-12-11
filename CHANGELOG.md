@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.1](https://github.com/bucketeer-io/react-client-sdk/compare/v0.1.0...v0.1.1) (2026-12-11)
+
+
+### Miscellaneous
+
+* update @bucketeer/js-client-sdk to 2.6.1 ([fcd108c](https://github.com/bucketeer-io/react-client-sdk/commit/fcd108cc93ca183b9158784a5bd6b382c893b23d))
+
+
+### Build System
+
+* **deps:** bump @bucketeer/js-client-sdk to v2.8.0 ([#20](https://github.com/bucketeer-io/react-client-sdk/issues/20)) ([bb2df8b](https://github.com/bucketeer-io/react-client-sdk/commit/bb2df8b069541260833eb4ec69589919214f98d4))
+
 ## [0.1.0](https://github.com/bucketeer-io/react-client-sdk/compare/v0.0.2...v0.1.0) (2025-11-20)
 
 
