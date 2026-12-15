@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/bucketeer-io/react-client-sdk/compare/v0.1.1...v0.1.2) (2026-12-15)
+
+
+### Build System
+
+* **deps:** bump example vite to 7.3.8 [SECURITY] ([#23](https://github.com/bucketeer-io/react-client-sdk/issues/23)) ([32b3793](https://github.com/bucketeer-io/react-client-sdk/commit/32b379302abcee3b9b9fc26195a6ec2bea1323fc))
+
 ## [0.1.1](https://github.com/bucketeer-io/react-client-sdk/compare/v0.1.0...v0.1.1) (2026-12-11)
 
 
